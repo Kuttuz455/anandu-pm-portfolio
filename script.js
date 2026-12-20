@@ -17,15 +17,3 @@ if (slides.length) {
     showSlide(current);
   });
 }
-
-// Load images when they exist. Put your files in /images with these names.
-// Missing files keep the gradient placeholder.
-document.querySelectorAll('.frame-img .img-note').forEach((note) => {
-  const text = note.textContent.trim();
-  if (!text.toLowerCase().startsWith('images/')) return;
-  const img = new Image();
-  img.onload = () => {
-    note.parentElement.style.backgroundImage = `url("${text}")`;
-  };
-  img.src = text;
-});
