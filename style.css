@@ -216,6 +216,9 @@ h3 { font-weight: 500; letter-spacing: 0.04em; margin: 0 0 0.5rem; }
 
 /* GRIDS */
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-top: 1.4rem; align-items: start; }
+.frame-img a { display: block; line-height: 0; }
+.frame-img a:hover img { opacity: 0.88; }
+.frame-img img { transition: opacity 0.2s; }
 .chapter > .grid-3:first-of-type, .chapter-head + .grid-3 { margin-top: 0; }
 .chapter > .frame + .grid-3 { margin-top: 2.4rem; }
 .strip-row { margin-top: 2.4rem; }
